@@ -1,0 +1,9 @@
+run,service,group,cabinet,tick,event,reserved,amount
+boundary,52,transfer,FIRST,0,pool,0,18
+boundary,52,transfer,front,0,cap,0,12
+boundary,52,transfer,rear,0,cap,0,20
+boundary,52,transfer,rear,80,propose,X1,8
+boundary,52,transfer,rear,81,propose,X2,10
+boundary,52,transfer,front,82.5,quote,X3,8
+boundary,52,transfer,rear,82.5,quote,X2,10
+boundary,52,transfer,rear,84.5,quote,X2,10

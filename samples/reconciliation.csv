@@ -1,6 +1,7 @@
 run,arrival,event,reservation,meal,amount,linked,until
 boundary,75,receipt-review,C19,52,12,departures,94
 boundary,75,receipt-review,C23,52,12,departures,94
+boundary,79.5,advance,C19,52,12,departures,94
 boundary,78,settle-first,C18,51,10,booking,94
 boundary,81,query-settlement,C23,52,12,departures,94
 boundary,81,query-settlement,C18,51,10,booking,94
