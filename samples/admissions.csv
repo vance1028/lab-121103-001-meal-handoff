@@ -1,0 +1,12 @@
+run,reservation,meal,first_request,last_delivery,quantity,devices
+normal,N18,51,20,55,1,front+rear
+normal,N19,52,40,63,1,front+rear
+normal,N20,53,70,95,1,rear
+boundary,C18,51,20,70,1,front+rear
+boundary,C19,52,40,67,1,front+rear
+boundary,C20,51,59,71,1,rear
+boundary,C21,53,70,97,1,rear
+boundary,C22,54,54,69,1,rear
+boundary,C23,52,49,54,1,rear
+boundary,C24,53,68,96,1,front+rear
+boundary,C25,54,68,90,1,rear

@@ -1,0 +1,9 @@
+run,device,epoch,first_local,first_lo,first_hi,last_local,last_lo,last_hi
+normal,desk,1,0,0,0,100,100,100
+normal,front,1,0,0,0.2,35,35,35.2
+normal,front,2,0,35,35.2,30,65,65.2
+normal,rear,1,0,0,0.2,100,100,100.2
+boundary,desk,1,0,0,0,100,100,100
+boundary,front,1,0,0,0.2,35,35,35.2
+boundary,front,2,0,29,35,35,64,70
+boundary,rear,1,40,38,43,100,98,103

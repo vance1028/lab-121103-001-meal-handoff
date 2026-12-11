@@ -1,0 +1,5 @@
+run,plan,device,window_start,window_end,confirmation,staff
+normal,carry-on,rear,43,68,63,M1
+normal,recover-front,front,52,76,76,M1
+boundary,carry-on,rear,43,68,63,M1
+boundary,recover-front,front,52,76,75,M1

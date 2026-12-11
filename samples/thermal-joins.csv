@@ -1,0 +1,6 @@
+run,source,revision,device,epoch,point,slot,observation_local,valid_error
+normal,NL,1,rear,1,6,10,80,0.2
+boundary,QT,1,front,2,6,10,19,0.2
+boundary,QT,2,front,2,7,10,32,0.5
+boundary,QX,1,rear,1,6,11,56,0.3
+boundary,LM,1,rear,1,6,12,64,0.5

@@ -1,0 +1,3 @@
+run,lot,inventory_source,first_witness,last_witness,kind,confirmed_at,expires
+boundary,same-thermal-transfer,R1,QT,QX,cross-cabinet,74,90
+boundary,cabinet-cold-lot54,R2,LM,LM,same-cabinet-calibrated,84,90

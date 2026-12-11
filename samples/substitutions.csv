@@ -1,0 +1,4 @@
+run,reservation,eligible_meals,authorization_start,authorization_end,class
+boundary,C22,54,61,69,early
+boundary,C24,53+54,75,90,flexible
+boundary,C25,54,76,90,protected

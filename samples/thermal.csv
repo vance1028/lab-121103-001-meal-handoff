@@ -1,0 +1,8 @@
+run,source,revision,box,device,epoch,start_local,end_local,temp_lo,temp_hi,arrival,qualification
+normal,NL,1,53,rear,1,69,82,2.0,4.0,84,valid
+boundary,QT,1,53,front,2,18,28,2.5,4.1,66,valid
+boundary,QX,1,53,rear,1,54,63,2.8,4.3,67,valid
+boundary,QT,2,53,front,2,18,28,9.0,11.0,79,valid
+boundary,QT,2,53,front,2,18,28,9.0,11.0,79,valid
+boundary,LM,1,54,rear,1,57,65,2.2,3.5,68,valid
+boundary,LY,1,54,front,2,20,27,7.0,13.0,69,unknown

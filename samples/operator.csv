@@ -1,0 +1,14 @@
+run,arrival,kind,subject,value,deadline
+normal,35,checkpoint,cabin,1,72
+normal,61,decision,plan,carry-on,63
+boundary,44,checkpoint,cabin,1,90
+boundary,60,decision,plan,choose,63
+boundary,62,authorize,C22,menu54,69
+boundary,66.5,checkpoint,cabin,2,90
+boundary,67,restart-copy,cabin,2,90
+boundary,68,confirm,C25,menu54,90
+boundary,75,authorize,C24,menu53+54,90
+boundary,76,authorize,C24,menu53+54,90
+boundary,77,query,C24,menu53+54,90
+boundary,82,query,C24,menu53+54,90
+boundary,85,authorize,C24,menu54,90

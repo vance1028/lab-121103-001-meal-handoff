@@ -1,0 +1,4 @@
+run,source,revision,device,epoch,local,lower,upper,arrival
+boundary,FBOOT,1,front,2,18,50.95,51.05,82
+boundary,FBOOT,1,front,2,18,50.95,51.05,83
+boundary,RBOOT,1,rear,1,51,52.95,53.05,82

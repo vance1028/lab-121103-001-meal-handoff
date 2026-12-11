@@ -1,0 +1,14 @@
+run,arrival,request,reservation,meal,action,units
+normal,64,NR1,N19,52,redeem,1
+normal,96,NR2,N20,53,redeem,1
+boundary,64,BR1,C19,52,redeem,1
+boundary,65,BR2,C18,51,redeem,1
+boundary,74,BR3,C18,51,redeem,1
+boundary,80,BR2,C18,51,redeem,1
+boundary,91,BR4,C21,53,redeem,1
+boundary,66,BR5,C22,54,redeem,1
+boundary,68.5,BR5,C22,54,redeem,1
+boundary,77,BR6,C22,54,redeem,1
+boundary,80,BR7,C24,53,redeem,1
+boundary,86,BR9,C24,54,redeem,1
+boundary,89,BR8,C25,54,redeem,1

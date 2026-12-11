@@ -1,0 +1,4 @@
+run,source,action,box,device,quantity,tick,arrival,lot
+boundary,R1,manual-replacement,53,rear,1,72,74,same-thermal-transfer
+boundary,R2,manual-replacement,54,rear,1,84,84,cabinet-cold-lot54
+normal,R0,physical-count,53,rear,1,71,74,same-thermal-transfer

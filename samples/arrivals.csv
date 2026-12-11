@@ -1,0 +1,8 @@
+run,received,kind,device,meal,lo,hi,equipment
+normal,75,cabinet_count,front,51,0,0,none
+boundary,56,downtime,front,51,0,1,logger
+boundary,71,cabinet_count,rear,52,0,0,none
+boundary,73,missing_tail,front,51,0,1,logger
+boundary,79,corrected_count,front,51,0,0,logger
+boundary,61,cabinet_count,rear,54,1,1,none
+boundary,79,corrected_count,front,53,0,0,logger
