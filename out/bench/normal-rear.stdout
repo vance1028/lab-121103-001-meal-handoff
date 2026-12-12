@@ -1,0 +1,3 @@
+receipt group=0 local=44
+receipt group=1 local=70
+exit_stock_delta=1

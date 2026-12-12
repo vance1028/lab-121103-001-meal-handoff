@@ -1,0 +1,13 @@
+{
+  "sha256_rc": 0,
+  "sha256_output": "front: OK\nfront.debug: OK\nrear: OK\nrear.debug: OK\ndesk: OK\ndesk.debug: OK\n",
+  "processes": [
+    {"run":"normal","device":"desk","exit": 0,"ok":true,"expected_delta":0,"observed_delta":0,"expected_receipts":"receipt group=4095 local=20\nreceipt group=0 local=40\nreceipt group=1 local=70","observed_receipts":"receipt group=4095 local=20\nreceipt group=0 local=40\nreceipt group=1 local=70","stdout_file":"normal-desk.stdout"},
+    {"run":"normal","device":"front","exit": 0,"ok":true,"expected_delta":2,"observed_delta":2,"expected_receipts":"receipt group=4095 local=21","observed_receipts":"receipt group=4095 local=21","stdout_file":"normal-front.stdout"},
+    {"run":"normal","device":"rear","exit": 0,"ok":true,"expected_delta":1,"observed_delta":1,"expected_receipts":"receipt group=0 local=44\nreceipt group=1 local=70","observed_receipts":"receipt group=0 local=44\nreceipt group=1 local=70","stdout_file":"normal-rear.stdout"},
+    {"run":"boundary","device":"desk","exit": 0,"ok":true,"expected_delta":0,"observed_delta":0,"expected_receipts":"receipt group=4095 local=20\nreceipt group=0 local=40\nreceipt group=1 local=49\nreceipt group=2 local=54\nreceipt group=3 local=59\nreceipt group=4 local=70","observed_receipts":"receipt group=4095 local=20\nreceipt group=0 local=40\nreceipt group=1 local=49\nreceipt group=2 local=54\nreceipt group=3 local=59\nreceipt group=4 local=70","stdout_file":"boundary-desk.stdout"},
+    {"run":"boundary","device":"front","exit": 0,"ok":true,"expected_delta":3,"observed_delta":3,"expected_receipts":"receipt group=4095 local=21","observed_receipts":"receipt group=4095 local=21","stdout_file":"boundary-front.stdout"},
+    {"run":"boundary","device":"rear","exit": 0,"ok":true,"expected_delta":3,"observed_delta":3,"expected_receipts":"receipt group=0 local=43\nreceipt group=1 local=58\nreceipt group=2 local=70","observed_receipts":"receipt group=0 local=43\nreceipt group=1 local=58\nreceipt group=2 local=70","stdout_file":"boundary-rear.stdout"}
+  ],
+  "failures": 0
+}

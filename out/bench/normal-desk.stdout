@@ -1,0 +1,4 @@
+receipt group=4095 local=20
+receipt group=0 local=40
+receipt group=1 local=70
+exit_stock_delta=0
